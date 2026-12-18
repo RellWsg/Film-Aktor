@@ -1,6 +1,6 @@
 # Film dan Aktor
 
-Program konsol C++ untuk latihan Struktur Data, Topik 10. Program menghubungkan film dengan pemerannya menggunakan Multi Linked List (MLL-01) dan mencari film berdasarkan ID menggunakan Binary Search Tree (BST).
+Program konsol C++ sebagai Tugas Besar Struktur Data, Topik 10. Program menghubungkan film dengan pemerannya menggunakan Multi Linked List (MLL-01) dan mencari film berdasarkan ID menggunakan Binary Search Tree (BST).
 
 ## Menjalankan program
 
