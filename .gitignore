@@ -1,0 +1,10 @@
+# Code::Blocks
+/bin/
+/obj/
+*.layout
+*.depend
+*.cbTemp
+*.save
+*.bak
+*.o
+*.exe
